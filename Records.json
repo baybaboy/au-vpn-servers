@@ -1,10 +1,10 @@
 [
     {
         "LOCATION": "Australia",
-        "HOSTNAME": "167.179.191.247",
-        "PORT": 1487,
+        "HOSTNAME": "144.6.191.12",
+        "PORT": 1314,
         "UPTIME": "100%",
-        "PING": "203",
+        "PING": "206",
         "FLAG": "AU",
         "SESSIONS": 0,
         "LINE_QUALITY": 100,
